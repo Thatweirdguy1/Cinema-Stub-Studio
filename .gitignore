@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.venv/
+.v3venv/
+__pycache__/
+.env
+.env.*
+!.env.example
+data/
+bookings.json
+library.json
+*.pdf
+*.zip
+.streamlit/
+test-results/
+playwright-report/
+*.sqlite3*

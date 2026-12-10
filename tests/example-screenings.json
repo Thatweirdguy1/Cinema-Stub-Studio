@@ -1,0 +1,6 @@
+[
+  {"id":"1","title":"Paper Moons","date":"8 February 2030","time":"2:00 PM","theatre":"Example Picturehouse","screen":"Screen 1","format":"2D","seats":"B4","status":"Watched"},
+  {"id":"2","title":"The Lantern Room","date":"17 May 2030","time":"7:00 PM","theatre":"Example Cinema","screen":"Screen 2","format":"2D","seats":"F2","status":"Upcoming"},
+  {"id":"3","title":"Midnight Signal","date":"24 June 2030","time":"8:30 PM","theatre":"Example Picturehouse","screen":"Screen 3","format":"2D","seats":"PRE-C2, C3, C4","status":"Watched"},
+  {"id":"18","title":"North of Tomorrow","status":"Details incomplete"}
+]
